@@ -16,9 +16,8 @@ public-projects/
 Each project folder owns its own files, assets, notes, and internal layout. Subfolder conventions (e.g., `docs/`, `src/`, `exports/`) live inside each project as needed.
 
 ## How Projects Arrive
-**From incubation:** Move `developing/<slug>.md` into the new `<project-name>/` folder (e.g., as `docs/origin.md` or part of its `README.md`) so the original context travels with it.
-
-**Direct start:** Create a top-level `<project-name>/` folder with a brief `README.md` describing what it is and its current status.
+* **From incubation:** Move `developing/<slug>.md` into the new `<project-name>/` folder (e.g., as `docs/origin.md` or part of its `README.md`) so the original context travels with it.
+* **Direct start:** Create a top-level `<project-name>/` folder with a brief `README.md` describing what it is and its current status.
 
 ## Guardrails
 * **Public-safe only:** Assume everything committed here can be viewed by anyone. No private drafts, personal contact info, or internal credentials.
